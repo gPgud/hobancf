@@ -406,6 +406,11 @@ main .hero .hero-headline .inner .hero-title .line-wrapper span i{
         font-size: 11.733vw;
     }
 }
+@media all and (max-width: 460px){
+    main .hero .hero-headline .inner .hero-title{
+        padding-top: 150px;
+    }
+}
 
 /* 메인 백그라운드 이미지 */
 main .hero .hero-bg{
@@ -439,6 +444,7 @@ main .hero .hero-bg .hero-visual{
         background-image: url(images/bg_intro_mo.jpg);
         background-position: right;
         transform: scale(1.4);
+        /* margin-right: 10px; */
     }
 }
 
@@ -1070,7 +1076,7 @@ main #apply{
     background-color: #000;
     color: #fff;
     position: fixed;
-    top: 20%; right: -70px; 
+    top: 25%; right: -70px; 
     transform: rotate(90deg);
     text-align: center;
     line-height: 60px;
