@@ -100,7 +100,9 @@ $(document).ready(function(){
     // 2. 메인 비주얼
     //////////////////////////////////////////////////////
     $(".hero-visual").css({
-        transform: "scale(1)"
+        transform: "scale(1)",
+        backgroundPosition: "bottom",
+        marginTop: "55px"
     });
 
     setTimeout(() => {

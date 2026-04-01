@@ -438,6 +438,7 @@ main .hero .hero-bg .hero-visual{
     main .hero .hero-bg .hero-visual {
         background-image: url(images/bg_intro_mo.jpg);
         background-position: right;
+        transform: scale(1.4);
     }
 }
 
@@ -468,6 +469,14 @@ main .project .inner .project-list{
     }
     main .project .inner .project-list{
         margin-top: 10px;
+    }
+}
+@media all and (max-width: 460px){
+    main .project{
+        padding: 50px 0;
+    }
+    main .project{
+        min-height: 0;
     }
 }
 
@@ -840,8 +849,14 @@ main .exhibition .inner .exhibition-list .exhibition-item a figure figcaption .e
 /* ----------------- 뉴스 섹션 */
 main .news{
     width: 100%;
-    padding: 180px 0 240px 0;
+    padding: 180px 0 240px;
     background-color: #f8f8f8;
+}
+
+@media all and (max-width: 768px){
+    main .news{
+        padding: 80px 0 160px;
+    }
 }
 
 /* --- 상단 영역 */
@@ -1030,7 +1045,6 @@ main .news .inner .news-content #notice .news-item a .img-wrap img{ /* 공지사
     justify-content: center;
     margin-top: 20px;
     font-size: 0;
-
     }
     .swiper-pagination-bullet{
     width: 6px; height: 6px;
