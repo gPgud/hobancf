@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>호반문화재단</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="index.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="index.js"></script>
+</head>
+<body>
+<!-- 헤더 시작 -->
+    <header>
+        <div class="header-inner">
+            <!----- 로고 ----->
+            <h1 class="logo">
+                <a href="/">
+                    <img src="images/logo.png" alt="호반문화재단">
+                </a>
+            </h1>
+
+            <!----- 메인 메뉴 ----->
+            <nav class="gnb" aria-label="메인 메뉴">
+                <ul class="gnb-list">
+                    <!-- 1 -->
+                    <li>
+                        <a href="#">재단소개</a>
+                        <ul class="sub-menu">
+                            <li><a href="#">호반문화재단</a></li>
+                            <li><a href="#">이사장 인사말</a></li>
+                            <li><a href="#">연혁</a></li>
+                        </ul>
+                    </li>
+                    <!-- 2 -->
+                    <li>
+                        <a href="#">전시</a>
+                        <ul class="sub-menu">
+                            <li><a href="#">EXHIBITION</a></li>
+                            <li><a href="#">ARTIST</a></li>
+                        </ul>
+                    </li>
+                    <!-- 3 -->
+                    <li>
+                        <a href="#">주요사업</a>
+                        <ul class="sub-menu">
+                            <li><a href="#">호반아트리움</a></li>
+                            <li><a href="#">호반미술상</a></li>
+                            <li><a href="#">H-EAA</a></li>
+                            <li><a href="#">예술공작소</a></li>
+                            <li><a href="#">H아트랩</a></li>
+                            <li><a href="#">기타 지원사업</a></li>
+                            <li><a href="#">아카이브</a></li>
+                        </ul>
+                    </li>
+                    <!-- 4 -->
+                    <li>
+                        <a href="#">재단소식</a>
+                        <ul class="sub-menu">
+                            <li><a href="#">공지사항</a></li>
+                            <li><a href="#">재단활동</a></li>
+                            <li><a href="#">발행물</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+            <!----- 언어 선택 ----->
+            <div class="language">
+                <button type="button" class="lang-btn" aria-label="언어 선택">
+                    <img src="images/ico_globe.png" alt="">
+                </button>
+                <ul class="language-list">
+                    <li><a href="#">KOR</a></li>
+                    <li><a href="#">ENG</a></li>
+                </ul>
+            </div>
+
+            <!-- 2차 노출 -->
+            <div class="utility-btn"></div>
+            <div class="utility">
+                <nav class="utility-gnb" aria-label="메인 메뉴">
+                    <ul class="utility-gnb-list">
+                        <!-- 1 -->
+                        <li>
+                            <a href="#">재단소개</a>
+                            <ul class="utility-sub-menu">
+                                <li><a href="#">호반문화재단</a></li>
+                                <li><a href="#">이사장 인사말</a></li>
+                                <li><a href="#">연혁</a></li>
+                            </ul>
+                        </li>
+                        <!-- 2 -->
+                        <li>
+                            <a href="#">전시</a>
+                            <ul class="utility-sub-menu">
+                                <li><a href="#">EXHIBITION</a></li>
+                                <li><a href="#">ARTIST</a></li>
+                            </ul>
+                        </li>
+                        <!-- 3 -->
+                        <li>
+                            <a href="#">주요사업</a>
+                            <ul class="utility-sub-menu">
+                                <li><a href="#">호반아트리움</a></li>
+                                <li><a href="#">호반미술상</a></li>
+                                <li><a href="#">H-EAA</a></li>
+                                <li><a href="#">예술공작소</a></li>
+                                <li><a href="#">H아트랩</a></li>
+                                <li><a href="#">기타 지원사업</a></li>
+                                <li><a href="#">아카이브</a></li>
+                            </ul>
+                        </li>
+                        <!-- 4 -->
+                        <li>
+                            <a href="#">재단소식</a>
+                            <ul class="utility-sub-menu">
+                                <li><a href="#">공지사항</a></li>
+                                <li><a href="#">재단활동</a></li>
+                                <li><a href="#">발행물</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </nav>
+                <ul class="utility-language-list">
+                    <li><a href="#">KOR</a></li>
+                    <li><a href="#">ENG</a></li>
+                </ul>
+            </div>
+            <!-- 2차 노출 -->
+
+            <!-- 드롭다운 배경 -->
+            <div class="dropDown-bg"></div>
+        </div>
+    </header>
+<!-- 헤더 끝 -->
+
+<!-- 섹션시작 -->
+    <main id="main" class="main-page">
+        <!------------ 메인 비주얼 섹션------------>
+        <section class="hero hero-section" aria-labelledby="hero-title">
+            <!----- 상단 메세지 영역 ----->
+            <div class="hero-headline">
+                <div class="inner">
+                    <h2 id="hero-title" class="hero-title">
+                        <div class="line-wrapper"><span><i>CREATING</i></span> &nbsp;&nbsp; <span><i>CULTURE,</i></span></div>
+                        <div class="line-wrapper"><span><i>CONNECTING</i></span> &nbsp;&nbsp; <span><i>HEARTS.</i></span></div>
+                    </h2>
+                </div>
+            </div>
+            <!----- 메인 백그라운드 이미지 ----->
+            <div class="hero-bg">
+                <div class="hero-visual"></div>
+            </div>
+        </section>
+
+
+        <!------------ 프로젝트 섹션 ------------>
+        <section class="project" aria-labelledby="project-title">
+            <div class="inner">
+                <h2 id="project-title" class="section-title">MAIN PROJECT</h2>
+
+                <ul class="project-list">
+                    <!-- 1 -->
+                    <li class="project-item">
+                        <article class="project-card">
+                            <div class="mask"></div>
+                            <a href="#">
+                                <div class="img-wrap"></div>
+                                <div class="project-content">
+                                    <p class="project-category">복합문화예술공간</p>
+                                    <h3 class="project-title">호반아트리움</h3>
+                                </div>
+                                <div class="hover-text">
+                                    <span>호반아트리움</span>
+                                    <img src="images/ico_arrow-next-white.png" alt="">
+                                </div>
+                            </a>
+                        </article>
+                    </li>
+                    <!-- 2 -->
+                    <li class="project-item">
+                        <article class="project-card">
+                            <div class="mask"></div>
+                            <a href="#">
+                                <div class="project-content">
+                                    <p class="project-category">원로·중견 작가 지원사업</p>
+                                    <h3 class="project-title">호반미술상</h3>
+                                </div>
+                                <div class="img-wrap"></div>
+                                <div class="hover-text">
+                                    <span>호반미술상</span>
+                                    <img src="images/ico_arrow-next-white.png" alt="">
+                                </div>
+                            </a>
+                        </article>
+                    </li>
+                    <!-- 3 -->
+                    <li class="project-item">
+                        <article class="project-card">
+                            <div class="mask"></div>
+                            <a href="#">
+                                <div class="img-wrap"></div>
+                                <div class="project-content">
+                                    <p class="project-category">전국청년작가 미술공모전</p>
+                                    <h3 class="project-title">H-EAA</h3>
+                                </div>
+                                <div class="hover-text">
+                                    <span>H-EAA</span>
+                                    <img src="images/ico_arrow-next-white.png" alt="">
+                                </div>
+                            </a>
+                        </article>
+                    </li>
+                    <!-- 4 -->
+                    <li class="project-item">
+                        <article class="project-card">
+                            <div class="mask"></div>
+                            <a href="#">
+                                <div class="project-content">
+                                    <p class="project-category">발달장애인 문화예술 지원사업</p>
+                                    <h3 class="project-title">예술공작소</h3>
+                                </div>
+                                <div class="img-wrap"></div>                               
+                                <div class="hover-text">
+                                    <span>예술공작소</span>
+                                    <img src="images/ico_arrow-next-white.png" alt="">
+                                </div>
+                            </a>
+                        </article>
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <!------------ 프로젝트 섹션 ------------>
+
+
+        <!------------ 전시 섹션 ------------>
+        <section class="exhibition" aria-labelledby="exhibition-title">
+            <div class="inner">
+                <div class="exhibition-header">
+                    <h2 id="exhibition-title" class="section-title">CURRENT EXHIBITIONS</h2>
+                    <a href="#" class="exhibition-more">
+                        <span>전체보기</span>
+                        <img src="images/ico_more.png" alt="">
+                    </a>
+                </div>
+
+                <ul class="exhibition-list">
+                    <!-- 1 -->
+                    <li class="exhibition-item">
+                        <a href="#" class="exhibition-card">
+                            <figure>
+                                <div class="img-wrap">
+                                    <img src="images/thumbnail_202508271613046.jpg" alt="고요한 빛, 황홀의 틈 전시 포스터">
+                                </div>
+                                <figcaption>
+                                    <p class="exhibition-date">
+                                        <time datetime="2025-09-02">25.09.02</time>
+                                        ~
+                                        <time datetime="2026-01-04">26.01.04</time>
+                                    </p>
+                                    <h3 class="exhibition-title">
+                                        <span>고요한 빛, 황홀의 틈 Gleam of a Silent Ecstasy</span>
+                                    </h3>
+                                </figcaption>
+                            </figure>
+                        </a>
+                    </li>
+                    <!-- 2 -->
+                    <li class="exhibition-item">
+                        <a href="#" class="exhibition-card">
+                            <figure>
+                                <div class="img-wrap">
+                                    <img src="images/thumbnail_202506171711166.jpg" alt="피어나는 시간 전시 포스터">
+                                </div>
+                                <figcaption>
+                                    <p class="exhibition-date">
+                                        <time datetime="2025-06-18">25.06.18</time>
+                                        ~
+                                        <time datetime="2025-08-17">25.08.17</time>
+                                    </p>
+                                    <h3 class="exhibition-title">
+                                        <span>Time to Bloom: 피어나는 시간</span>
+                                    </h3>
+                                </figcaption>
+                            </figure>
+                        </a>
+                    </li>
+                    <!-- 3 -->
+                    <li class="exhibition-item">
+                        <a href="#" class="exhibition-card">
+                            <figure>
+                                <div class="img-wrap">
+                                    <img src="images/thumbnail_202503261142596.jpg" alt="단초의 구 전시 포스터">
+                                </div>
+                                <figcaption>
+                                    <p class="exhibition-date">
+                                        <time datetime="2025-04-02">25.04.02</time>
+                                        ~
+                                        <time datetime="2025-06-08">25.06.08</time>
+                                    </p>
+                                    <h3 class="exhibition-title">
+                                        <span>단초의 구球</span>
+                                    </h3>
+                                </figcaption>
+                            </figure>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <!------------ 전시 섹션 ------------>
+
+
+        <!------------ 뉴스 섹션 ------------>
+        <section class="news" aria-labelledby="news-title">
+            <div class="inner">
+                <!-- 상단 영역 -->
+                <div class="news-header">
+                    <div class="news-top">
+                        <h2 id="news-title" class="section-title">NEWS</h2>
+                        <a href="#" class="news-more">
+                            <span>전체보기</span>
+                            <img src="images/ico_more.png" alt="">
+                        </a>
+                    </div>
+                    <!-- 탭 메뉴 -->
+                    <nav class="news-tab" aria-label="뉴스 카테고리">
+                        <ul>
+                            <li>
+                                <button class="active" data-tab="program" aria-selected="true">프로그램</button>
+                            </li>
+                            <li>
+                                <button data-tab="media" aria-selected="false">언론보도</button>
+                            </li>
+                            <li>
+                                <button data-tab="notice" aria-selected="false">공지사항</button>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+
+                <!-- 콘텐츠 영역 -->
+                <div class="news-content">
+                    <!-- 프로그램 -->
+                    <div class="news-panel swiper active" id="program">
+                        <ul class="news-list swiper-wrapper">
+                            <!-- 1 -->
+                            <li class="news-item swiper-slide">
+                                <a href="#">
+                                    <span class="news-category">프로그램</span>
+                                    <h3 class="news-title">
+                                        [H ART LAB] 4기 입주자 선정 및 오리엔테이션 개최
+                                    </h3>
+                                    <time datetime="2026-01-08" class="news-date">2026.01.08</time>
+                                    <div class="img-wrap">
+                                        <img src="images/thumbnail_202601191348261.jpg" alt="H ART LAB 4기 입주 작가 6인 프로필 사진">
+                                    </div>
+                                </a>
+                            </li>
+                            <!-- 2 -->
+                            <li class="news-item swiper-slide">
+                                <a href="#">
+                                    <span class="news-category">프로그램</span>
+                                    <h3 class="news-title">
+                                        [호반아트리움] 전시 연계 심리 드로잉 프로그램 &lt;상상력의 회복: 공백을 거닐다&gt; 진행
+                                    </h3>
+                                    <time datetime="2025-12-23" class="news-date">2025.12.23</time>
+                                    <div class="img-wrap">
+                                        <img src="images/thumbnail_202601191321351.jpg" alt="심리 드로잉 프로그램 진행 모습">
+                                    </div>
+                                </a>
+                            </li>
+                            <!-- 3 -->
+                            <li class="news-item swiper-slide">
+                                <a href="#">
+                                    <span class="news-category">프로그램</span>
+                                    <h3 class="news-title">
+                                        [언론배포] 호반그룹, 소외계층 예술활동 지원 문화격차 해소 앞장
+                                    </h3>
+                                    <time datetime="2025-11-14" class="news-date">2025.11.14</time>
+                                    <div class="img-wrap">
+                                        <img src="images/thumbnail_202601191237161.jpg" alt="예술 체험 프로그램 참여 장면">
+                                    </div>
+                                </a>
+                            </li>
+                        </ul>
+                        <div class="swiper-pagination"></div>
+                    </div>
+                    <!-- 언론보도 -->
+                    <div class="news-panel swiper" id="media">
+                        <ul class="news-list swiper-wrapper">
+                            <!-- 1 -->
+                            <li class="news-item swiper-slide">
+                                <a href="#">
+                                    <span class="news-category">언론보도</span>
+                                    <h3 class="news-title">
+                                        <span>[언론배포] 호반문화재단, 창작공간 지원사업 'H아트랩' 입주자 6인 선정</span>
+                                    </h3>
+                                    <time datetime="2026-01-19" class="news-date">2026.01.19</time>
+                                    <div class="img-wrap">
+                                        <img src="images/thumbnail_202601191330371.jpg" alt="H아트랩 입주 작가 단체 사진">
+                                    </div>
+                                </a>
+                            </li>
+                            <!-- 2 -->
+                            <li class="news-item swiper-slide">
+                                <a href="#">
+                                    <span class="news-category">언론보도</span>
+                                    <h3 class="news-title">
+                                        <span>[언론보도] [기업이 문화를 키운다] 신진부터 원로까지 … 작가 인생 맞춤형 미술 지원</span>
+                                    </h3>
+                                    <time datetime="2025-07-02" class="news-date">2025.07.02</time>
+                                    <div class="img-wrap">
+                                        <img src="images/thumbnail_202509031523071.jpg" alt="미술관 전시 공간 내부 모습">
+                                    </div>
+                                </a>
+                            </li>
+                            <!-- 3 -->
+                            <li class="news-item swiper-slide">
+                                <a href="#">
+                                    <span class="news-category">언론보도</span>
+                                    <h3 class="news-title">
+                                        <span>[언론보도] 예술과 비즈니스의 절묘한 만남, 호반그룹의 아름다운 동행 [마이케나스]</span>
+                                    </h3>
+                                    <time datetime="2025-04-28" class="news-date">2025.04.28</time>
+                                    <div class="img-wrap">
+                                        <img src="images/thumbnail_202509031512311.jpg" alt="전시장에서 작품 설명을 하는 작가">
+                                    </div>
+                                </a>
+                            </li>
+                        </ul>
+                        <div class="swiper-pagination"></div>
+                    </div>
+
+
+                    <!-- 공지사항 -->
+                    <div class="news-panel swiper" id="notice">
+                        <ul class="news-list swiper-wrapper">
+                            <!-- 1 -->
+                            <li class="news-item swiper-slide">
+                                <a href="#">
+                                    <span class="news-category">공지사항</span>
+                                    <h3 class="news-title">
+                                        <span>[예술공작소] 정은혜 &lt;고민상담소&gt; 신청안내</span>
+                                    </h3>
+                                    <time datetime="2025-09-23" class="news-date">2025.09.23</time>
+                                </a>
+                            </li>
+                            <!-- 2 -->
+                            <li class="news-item swiper-slide">
+                                <a href="#">
+                                    <span class="news-category">공지사항</span>
+                                    <h3 class="news-title">
+                                        <span>[H아트랩] 창작공간 지원사업 H아트랩 4기 모집</span>
+                                    </h3>
+                                    <time datetime="2025-09-23" class="news-date">2025.09.23</time>
+                                </a>
+                            </li>
+                            <!-- 3 -->
+                            <li class="news-item swiper-slide">
+                                <a href="#">
+                                    <span class="news-category">공지사항</span>
+                                    <h3 class="news-title">
+                                        <span>[호반문화재단] &lt;더 좋은 부모가 되는 마음의 기술&gt; 강연 신청 (마감)</span>
+                                    </h3>
+                                    <time datetime="2025-07-16" class="news-date">2025.07.16</time>
+                                </a>
+                            </li>
+                        </ul>
+                        <div class="swiper-pagination"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!------------ 뉴스 섹션 ------------>
+
+        <!----------- 픽스 -->
+        <!-- 지원하기 버튼 -->
+        <div id="apply">
+            <a href="https://hobancf.or.kr/business/common?seq=18">
+                <span>H-EAA 지원하기</span>
+            </a>
+        </div>
+        <!-- 탑 버튼 -->
+        <div id="top-btn">
+            <img src="images/ico_arrow-up.png" alt="">
+        </div>
+    </main>
+<!-- 섹션 끝 -->
+
+<!-- 푸터 시작 -->
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-left">
+                <div class="sns">
+                    <a href="https://www.instagram.com/hobancf/" target="_blank" rel="noopener">
+                        <img src="images/ico_instagram.png" alt="인스타그램">
+                        <span>INSTAGRAM</span>
+                    </a>
+                </div>
+                <div class="info">
+                    <address>호반문화재단 · 광주광역시 서구 상무대로 943, 5층 (쌍촌동)</address>
+                    <small>COPYRIGHT © 2023 HOBAN ALL RIGHTS RESERVED.</small>
+                </div>
+                <div class="gdweb"></div>
+                <div class="logo">
+                    <a href="/">
+                        <img src="images/logo-white.png" alt="호반문화재단">
+                    </a>
+                </div>
+            </div>
+            <div class="footer-right">
+                <div class="family-site">
+                    <button type="button" class="family-btn">
+                        <span>Family Site</span>
+                        <img src="images/select-arr-w.png" alt="">
+                    </button>
+                    <!-- 패밀리 사이트 -->
+                    <ul class="family-list">
+                        <li><a href="https://www.ihoban.co.kr/web" target="_blank" rel="noopener">호반건설</a></li>
+                        <li><a href="https://www.hobansf.or.kr/main.do" target="_blank" rel="noopener">호반장학재단</a></li>
+                        <li><a href="https://www.hobancf.or.kr/business/artSpace" target="_blank" rel="noopener">아트스페이스 호화</a></li>
+                        <li><a href="https://hobanartist.com/" target="_blank" rel="noopener">호반미술상</a></li>
+                        <li><a href="https://h-artlab.co.kr/" target="_blank" rel="noopener">H 아트랩</a></li>
+                    </ul>
+                </div>
+                <div class="site-img">
+                    <a href="https://www.mcst.go.kr/site/main.jsp" target="_blank" rel="noopener"><img src="images/logo_mcst_color.png" alt="문화체육관광부"></a>
+                    <a href="https://nts.go.kr/" target="_blank" rel="noopener"><img src="images/logo_nts_color.png" alt="국세청"></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
